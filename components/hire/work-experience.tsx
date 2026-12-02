@@ -28,7 +28,7 @@ export function WorkExperience() {
                   alt=""
                   width={160}
                   height={40}
-                  className={cn("h-10 w-40 max-w-full object-contain", job.logoTreatment === "grayscale" ? "grayscale" : "brightness-0")}
+                  className={cn("w-40 max-w-full object-contain", job.logoLayout === "stacked" ? "h-16" : "h-10", job.logoTreatment === "grayscale" ? "grayscale" : "brightness-0")}
                 />
               </a>
             </li>

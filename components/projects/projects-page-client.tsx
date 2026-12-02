@@ -30,11 +30,6 @@ export function ProjectsPageClient() {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [])
 
-  const subtitle =
-    activeCategory === "ios"
-      ? "Swift-crafted apps and SDKs for Apple platforms—performance with polish."
-      : "Modern web applications and playful frontends—pixels with purpose."
-
   return (
     <main className="min-h-[100vh] min-h-[100dvh] bg-brand-yellow pb-20">
       {/* Header Section */}
@@ -56,7 +51,17 @@ export function ProjectsPageClient() {
               </Title>
             </EaseIn>
             <EaseIn delay={100}>
-              <p className={cn(typography.subtitle, "text-brand-black max-w-2xl")}>{subtitle}</p>
+              <div className="space-y-6">
+                <p className={cn(typography.subtitle, "text-brand-black")}>
+                  I’ve helped build leading App Store apps serving millions of users, including
+                  GetYourGuide, Yassir, and several lifestyle apps at Bending Spoons. At Telepass
+                  and Nexi, I built payment SDKs that power tens of millions of transactions
+                  each month across third-party apps.
+                </p>
+                <p className={cn(typography.subtitle, "text-brand-black/70")}>
+                  Below are some of the apps, tools, and websites I build in my free time.
+                </p>
+              </div>
             </EaseIn>
           </div>
         </div>

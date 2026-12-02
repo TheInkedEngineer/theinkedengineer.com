@@ -1,5 +1,11 @@
 [
   {
+    "company": "GetYourGuide",
+    "website": "https://www.getyourguide.com/",
+    "logo": "/images/companies/getyourguide.svg",
+    "logoLayout": "stacked"
+  },
+  {
     "company": "Yassir",
     "website": "https://yassir.com/",
     "logo": "/images/companies/yassir.svg"
