@@ -69,6 +69,18 @@
   ],
   "web": [
     {
+      "id": "lebmash",
+      "title": "LebMASH",
+      "description": "A bilingual English and Arabic website for the Lebanese Medical Association for Sexual Health, bringing together health resources, publications, and a healthcare provider directory to support health equity for marginalized communities in Lebanon.",
+      "tech": [],
+      "status": "Beta",
+      "image": "/images/projects/lebmash.png",
+      "imageTreatment": "screenshot",
+      "color": "from-brand-yellow to-brand-pink",
+      "year": "",
+      "link": "https://beta.lebmash.org"
+    },
+    {
       "id": "sodaclubbing",
       "title": "SODA CLUBBING",
       "description": "A bold loud website, for Milan's number one explicit party.",
@@ -99,7 +111,7 @@
       "image": "/images/projects/giuliagiacone.png",
       "color": "from-pink-400 to-purple-500",
       "year": "2025",
-      "link": "https://giuliagiacone.com"
+      "link": "https://giuliagiacone.vercel.app"
     },
     {
       "id": "biancabeltramello",

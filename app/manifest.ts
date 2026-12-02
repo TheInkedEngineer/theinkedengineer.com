@@ -5,7 +5,7 @@ export default function manifest(): MetadataRoute.Manifest {
     name: "Firas - The Inked Engineer",
     short_name: "TheInkedEngineer",
     description:
-      "Hi, I am Firas & I build things. I am a Staff iOS Engineer and web enthusiast sharing technical articles and showcasing creative projects.",
+      "Hi, I am Firas & I build things. I am a Staff Software Engineer working across mobile products, developer infrastructure, and AI tooling, sharing technical articles and creative projects.",
     start_url: "/",
     display: "standalone",
     background_color: "#F4D35E",

@@ -90,6 +90,7 @@ export function ProjectsPageClient() {
           {projects[activeCategory].map((project, index) => {
             const hasLink = Boolean(project.link?.trim())
             const isExternal = hasLink && project.link.startsWith("http")
+            const isScreenshot = "imageTreatment" in project && project.imageTreatment === "screenshot"
 
             const cardContent = (
               <Card variant="default" interactive={hasLink} className="group">
@@ -98,13 +99,15 @@ export function ProjectsPageClient() {
                   <img
                     src={project.image || "/placeholder.svg"}
                     alt={project.title}
-                    className="w-full h-full object-cover mix-blend-overlay opacity-80"
+                    className={cn("w-full h-full object-cover", !isScreenshot && "mix-blend-overlay opacity-80")}
                   />
-                  <div className="absolute top-4 right-4">
-                    <span className="px-3 py-1 bg-brand-black/80 text-white text-sm font-bold rounded-full">
-                      {project.year}
-                    </span>
-                  </div>
+                  {project.year && (
+                    <div className="absolute top-4 right-4">
+                      <span className="px-3 py-1 bg-brand-black/80 text-white text-sm font-bold rounded-full">
+                        {project.year}
+                      </span>
+                    </div>
+                  )}
                   <div className="absolute bottom-4 left-4">
                     <span
                       className={`px-3 py-1 text-xs font-bold rounded-full ${

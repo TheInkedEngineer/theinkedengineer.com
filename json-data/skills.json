@@ -1,56 +1,72 @@
 {
   "companies": [
     {
-      "title": "iOS Architecture & System Design",
-      "desc": "Building modular, scalable apps that are easy to evolve and maintain."
+      "title": "Agent Harnesses & Developer Tools",
+      "desc": "Building the tools, context, and execution workflows that help coding agents work effectively inside complex codebases."
     },
     {
-      "title": "Concurrency Expertise",
-      "desc": "Performance-focused, rock-solid code for complex, real-time systems."
+      "title": "Engineering Workflow Automation",
+      "desc": "Automating repetitive engineering work, from alert triage and information gathering to release preparation and documentation."
     },
     {
-      "title": "Design Systems & Collaboration",
-      "desc": "Driving alignment between design and engineering to move faster and smarter."
+      "title": "Evaluation & Reliability",
+      "desc": "Testing agent behaviour, tracing failures, and adding validation and human review where workflows need oversight."
     },
     {
-      "title": "Engineering Leadership",
-      "desc": "Mentoring teams, defining technical strategies, and setting high-quality standards."
+      "title": "Mobile Architecture & Migrations",
+      "desc": "Working across iOS and React Native, and leading platform migrations with incremental rollouts and rollback paths."
+    },
+    {
+      "title": "iOS Infrastructure & CI",
+      "desc": "Improving package caching and CI job scheduling to shorten feedback loops, and documenting how builds and releases work."
+    },
+    {
+      "title": "Technical Leadership",
+      "desc": "Writing proposals, aligning teams on priorities, and unblocking work across platform boundaries. Sharing knowledge through workshops and talks."
     }
   ],
   "freelance": [
     {
-      "title": "AI-Powered Bots",
-      "desc": "Python-based, RAG-driven bots with custom tooling that solve real-world problems."
+      "title": "Workflow Automation",
+      "desc": "Turning recurring manual tasks into automations that connect the tools your business already uses."
     },
     {
-      "title": "Clean, Maintainable Code",
-      "desc": "I obsess over clarity and maintainability, ensuring your project is easy to grow."
+      "title": "AI Assistants & Integrations",
+      "desc": "Building assistants that search your documents, work with your APIs, and carry out clearly defined tasks."
     },
     {
-      "title": "Creative Digital Experiences",
-      "desc": "From fun and engaging designs to polished, professional interfaces."
+      "title": "Practical AI Implementation",
+      "desc": "Taking a specific problem from a working prototype to an integration your team can use and maintain."
     },
     {
-      "title": "Collaboration-First Mindset",
-      "desc": "I thrive on working closely with designers, developers, and product thinkers."
+      "title": "Websites & User Interfaces",
+      "desc": "Building responsive websites and intuitive interfaces, working closely with designers and product teams."
     }
   ],
   "startups": [
     {
+      "title": "AI Product Prototypes",
+      "desc": "Building working prototypes to test whether an AI feature solves a real customer problem."
+    },
+    {
+      "title": "Agent Infrastructure",
+      "desc": "Setting up tool access, context, workflow state, and evaluation as the foundation for agent-based products."
+    },
+    {
+      "title": "Internal Operations Automation",
+      "desc": "Automating recurring operational work so a small team can spend more time on its product and customers."
+    },
+    {
       "title": "Rapid Product Development",
-      "desc": "Getting your idea from concept to launch quickly without sacrificing quality."
+      "desc": "Taking your idea from concept to a working product, with short feedback loops and maintainable code."
     },
     {
       "title": "Flexible CMS Websites",
-      "desc": "Next.js and TinaCMS solutions that balance speed, customization, and beautiful, responsive design."
+      "desc": "Building responsive Next.js and TinaCMS websites that your team can update as the business grows."
     },
     {
       "title": "Strategic Tech Guidance",
-      "desc": "Helping you make the right architectural decisions early so you can scale later."
-    },
-    {
-      "title": "Hands-on Problem Solving",
-      "desc": "Rolling up my sleeves to tackle urgent technical challenges."
+      "desc": "Choosing an architecture, defining technical priorities, and helping your team make practical decisions as the product grows."
     }
   ]
 }

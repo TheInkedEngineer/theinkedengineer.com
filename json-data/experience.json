@@ -1,0 +1,38 @@
+[
+  {
+    "company": "Yassir",
+    "website": "https://yassir.com/",
+    "logo": "/images/companies/yassir.svg"
+  },
+  {
+    "company": "TrueLayer",
+    "website": "https://truelayer.com/",
+    "logo": "/images/companies/truelayer.svg"
+  },
+  {
+    "company": "Telepass",
+    "website": "https://www.telepass.com/",
+    "logo": "/images/companies/telepass.svg",
+    "logoTreatment": "grayscale"
+  },
+  {
+    "company": "Nexi",
+    "website": "https://www.nexi.it/",
+    "logo": "/images/companies/nexi.svg"
+  },
+  {
+    "company": "Bending Spoons",
+    "website": "https://bendingspoons.com/",
+    "logo": "/images/companies/bending-spoons.svg"
+  },
+  {
+    "company": "Vinhood",
+    "website": "https://www.vinhood.com/",
+    "logo": "/images/companies/vinhood.svg"
+  },
+  {
+    "company": "NTT DATA",
+    "website": "https://www.nttdata.com/",
+    "logo": "/images/companies/ntt-data.svg"
+  }
+]

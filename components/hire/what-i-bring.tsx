@@ -17,7 +17,7 @@ type SkillsContent = {
 
 const TABS = [
   { id: "companies", label: "Companies" },
-  { id: "freelance", label: "Freelance & Collaborations" },
+  { id: "freelance", label: "Freelance" },
   { id: "startups", label: "Startups" },
 ] as const
 
@@ -30,56 +30,55 @@ export function WhatIBring({ content }: { content: SkillsContent }) {
   const items = content[activeTab]
 
   return (
-    <section className={cn(spacing.container, spacing.section)}>
-      {/* Header */}
-      <EaseIn>
-        <Title as="h2" align="center" margin="xl">WHAT I BRING</Title>
-      </EaseIn>
+    <section className={cn(spacing.container, spacing.sectionCompact)}>
+      <div className={spacing.content}>
+        {/* Header */}
+        <EaseIn>
+          <Title as="h2" align="center" margin="lg">WHAT I BRING</Title>
+        </EaseIn>
 
-      {/* Intro */}
-      <EaseIn>
-        <div className="text-center mb-12">
-          <p className={cn(typography.subtitle, "text-brand-black max-w-4xl mx-auto") }>
-            I don't just write code — I design systems, lead teams, and ship products that last. Whether it's scaling an
-            iOS app to millions of users, crafting a flexible CMS-powered website, or building intelligent AI bots, I
-            bring a mix of technical depth, strategic thinking, and clean, future-proof engineering.
-          </p>
-        </div>
-      </EaseIn>
-
-      {/* Segmented Control */}
-      <EaseIn delay={100}>
-        <div className="flex justify-center mb-8">
-          <SegmentedSwitch options={options} value={activeTab} onChange={(v) => setActiveTab(v as TabId)} />
-        </div>
-      </EaseIn>
-
-      {/* Dynamic Content Card */}
-      <EaseIn delay={150}>
-        <Card className="bg-brand-black text-brand-yellow max-w-4xl mx-auto">
-          <div className="p-0">
-            <Title
-              as="h3"
-              variant="card"
-              align="center"
-              className="mb-8 underline decoration-2 underline-offset-4 decoration-brand-yellow text-brand-yellow"
-            >
-              For {TABS.find((t) => t.id === activeTab)?.label}
-            </Title>
-            <div className="grid md:grid-cols-2 gap-6">
-              {items.map((item, index) => (
-                <div key={`${activeTab}-${index}`} className="flex items-start gap-3">
-                  <span className="text-brand-yellow mt-1 text-xl">●</span>
-                  <div>
-                    <span className="font-semibold text-lg block mb-1">{item.title}</span>
-                    <span className="text-brand-yellow/80 text-sm leading-relaxed">{item.desc}</span>
-                  </div>
-                </div>
-              ))}
-            </div>
+        {/* Intro */}
+        <EaseIn>
+          <div className="text-center mb-8">
+            <p className={cn(typography.subtitle, spacing.reading, "text-brand-black") }>
+              I connect AI agents to the tools and context they need, automate recurring work, and build
+              the mobile and web products around them. That includes AI-assisted alert triage and tools
+              and documentation that help engineers and coding agents work with complex systems.
+            </p>
           </div>
-        </Card>
-      </EaseIn>
+        </EaseIn>
+
+        {/* Segmented Control */}
+        <EaseIn delay={100}>
+          <div className="flex justify-center mb-8">
+            <SegmentedSwitch variant="solid" options={options} value={activeTab} onChange={(v) => setActiveTab(v as TabId)} />
+          </div>
+        </EaseIn>
+
+        {/* Dynamic Content Card */}
+        <EaseIn delay={150}>
+          <Card className="bg-brand-black text-brand-yellow hover:border-brand-black hover:shadow-lg transition-colors motion-reduce:transition-none">
+            <div className="p-0">
+              <Title
+                as="h3"
+                variant="card"
+                align="center"
+                className="mb-8 text-brand-yellow"
+              >
+                For {TABS.find((t) => t.id === activeTab)?.label}
+              </Title>
+              <div className="grid md:grid-cols-2 gap-6">
+                {items.map((item, index) => (
+                  <div key={`${activeTab}-${index}`}>
+                    <Title as="h4" margin="sm" className="text-brand-yellow">{item.title}</Title>
+                    <p className={cn(typography.body, "text-brand-yellow/70")}>{item.desc}</p>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </Card>
+        </EaseIn>
+      </div>
     </section>
   )
 }

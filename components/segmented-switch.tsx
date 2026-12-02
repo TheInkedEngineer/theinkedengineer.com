@@ -1,6 +1,8 @@
 "use client"
 
 import { useEffect, useRef } from "react"
+import { typography } from "@/lib/design-system"
+import { cn } from "@/lib/utils"
 
 type Option = {
   label: string
@@ -12,10 +14,34 @@ interface SegmentedSwitchProps {
   value: string
   onChange: (value: string) => void
   className?: string
+  variant?: "glass" | "solid"
 }
 
-export function SegmentedSwitch({ options, value, onChange, className = "" }: SegmentedSwitchProps) {
+export function SegmentedSwitch({ options, value, onChange, className = "", variant = "glass" }: SegmentedSwitchProps) {
   const activeIndex = Math.max(0, options.findIndex((o) => o.value === value))
+
+  if (variant === "solid") {
+    return (
+      <div className={cn("inline-flex max-w-full items-stretch gap-1 rounded-full border-2 border-brand-black p-1", className)}>
+        {options.map((opt) => (
+          <button
+            key={opt.value}
+            type="button"
+            aria-pressed={opt.value === value}
+            onClick={() => onChange(opt.value)}
+            className={cn(
+              typography.small,
+              "min-h-12 flex-1 rounded-full px-3 py-2 font-medium leading-tight transition-colors duration-300 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-black motion-reduce:transition-none",
+              opt.value === value ? "bg-brand-black text-brand-yellow" : "text-brand-black hover:bg-brand-yellow",
+            )}
+          >
+            {opt.label}
+          </button>
+        ))}
+      </div>
+    )
+  }
+
   return (
     <div className={`glass-switch no-shadow rounded-2xl overflow-hidden px-1.5 py-1.5 flex items-stretch gap-0 relative ${className}`}>
       <SelectionHighlight activeIndex={activeIndex} />

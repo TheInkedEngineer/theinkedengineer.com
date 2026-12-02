@@ -13,6 +13,10 @@ export const typography = {
 export const spacing = {
   container: 'container mx-auto px-4 sm:px-6 lg:px-8',
   section: 'py-12 md:py-16 lg:py-20',
+  sectionCompact: 'py-6 md:py-8 lg:py-10',
+  content: 'max-w-5xl mx-auto',
+  reading: 'max-w-4xl mx-auto',
+  pageBottom: 'pb-24 md:pb-28',
   card: 'p-6 md:p-8 lg:p-10',
   cardCompact: 'p-4 md:p-6',
 }
