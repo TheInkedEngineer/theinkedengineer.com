@@ -12,7 +12,7 @@ import { Title } from "@/components/ui/title"
 import projects from "@/json-data/projects.json"
 import { SegmentedSwitch } from "@/components/segmented-switch"
 import { getAnimationDelay, cn } from "@/lib/utils"
-import { typography, spacing } from "@/lib/design-system"
+import { borders, typography, spacing } from "@/lib/design-system"
 
 export function ProjectsPageClient() {
   const searchParams = useSearchParams()
@@ -100,20 +100,24 @@ export function ProjectsPageClient() {
             const cardContent = (
               <Card variant="default" interactive={hasLink} className="group">
                 {/* Project Image (edge-to-edge inside padded card) */}
-                <div className={`h-64 bg-gradient-to-br ${project.color} relative overflow-hidden -mx-6 md:-mx-8 lg:-mx-10 -mt-6 md:-mt-8 lg:-mt-10 mb-6`}>
+                <div className={cn(
+                  "h-64 bg-gradient-to-br relative overflow-hidden -mx-6 md:-mx-8 lg:-mx-10 -mt-6 md:-mt-8 lg:-mt-10 mb-6",
+                  project.color,
+                  isScreenshot && spacing.cardCompact,
+                )}>
                   <img
                     src={project.image || "/placeholder.svg"}
                     alt={project.title}
-                    className={cn("w-full h-full object-cover", !isScreenshot && "mix-blend-overlay opacity-80")}
+                    className={cn("w-full h-full object-cover", isScreenshot ? borders.radiusSmall : "mix-blend-overlay opacity-80")}
                   />
                   {project.year && (
-                    <div className="absolute top-4 right-4">
+                    <div className={cn("absolute right-4", isScreenshot ? "top-2" : "top-4")}>
                       <span className="px-3 py-1 bg-brand-black/80 text-white text-sm font-bold rounded-full">
                         {project.year}
                       </span>
                     </div>
                   )}
-                  <div className="absolute bottom-4 left-4">
+                  <div className={cn("absolute left-4", isScreenshot ? "bottom-2" : "bottom-4")}>
                     <span
                       className={`px-3 py-1 text-xs font-bold rounded-full ${
                         project.status === "Live" || project.status === "Live on App Store"

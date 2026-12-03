@@ -118,6 +118,9 @@
   --color-brand-yellow: var(--yellow);
   --color-brand-pink: var(--pink);
   --color-brand-black: var(--black);
+  --color-brand-forest: oklch(0.36 0.075 155);
+  --color-brand-sage: oklch(0.76 0.085 146);
+  --color-brand-plum: oklch(0.45 0.145 321);
   --radius-sm: calc(var(--radius) - 4px);
   --radius-md: calc(var(--radius) - 2px);
   --radius-lg: var(--radius);
