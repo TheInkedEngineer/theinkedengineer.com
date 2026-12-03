@@ -69,6 +69,18 @@
   ],
   "web": [
     {
+      "id": "valeriekhoury",
+      "title": "Valerie Khoury",
+      "description": "A portfolio website showcasing interiors and objects by Valerie Khoury, a multidisciplinary designer based in Zurich.",
+      "tech": ["NextJS"],
+      "status": "Live",
+      "image": "/images/projects/valeriekhoury.png",
+      "imageTreatment": "screenshot",
+      "color": "from-brand-yellow to-brand-pink",
+      "year": "",
+      "link": "https://www.valeriekhoury.com/"
+    },
+    {
       "id": "lebmash",
       "title": "LebMASH",
       "description": "A bilingual English and Arabic website for the Lebanese Medical Association for Sexual Health, bringing together health resources, publications, and a healthcare provider directory to support health equity for marginalized communities in Lebanon.",

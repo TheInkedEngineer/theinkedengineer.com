@@ -17,7 +17,7 @@ type AnchorProps = React.AnchorHTMLAttributes<HTMLAnchorElement> & BaseProps & {
 type NativeButtonProps = React.ButtonHTMLAttributes<HTMLButtonElement> & BaseProps & { href?: undefined }
 
 export function Button(props: AnchorProps | NativeButtonProps) {
-  const { variant = "primary", size = "md", className, children, ...rest } = props as any
+  const { variant = "primary", size = "md", className, children, ...rest } = props
 
   const base = "inline-flex items-center justify-center gap-2 rounded-full font-bold transition-colors duration-300 focus-visible:outline-hidden focus-visible:ring-[3px] focus-visible:ring-ring/50"
 
@@ -36,10 +36,9 @@ export function Button(props: AnchorProps | NativeButtonProps) {
 
   const classes = cn(base, variants[variant], sizes[size], className)
 
-  if ((rest as AnchorProps).href) {
-    const anchorProps = rest as AnchorProps
+  if (rest.href) {
     return (
-      <a {...anchorProps} className={classes}>
+      <a {...rest} className={classes}>
         {children}
       </a>
     )
